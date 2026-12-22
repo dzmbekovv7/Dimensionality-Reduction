@@ -1,0 +1,203 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+*.whl
+build/
+dist/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.Python
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+
+venv/
+.venv/
+env/
+ENV/
+backend/
+ml/
+virtualenv/
+
+# ==========================================
+# IDEs AND EDITORS
+# ==========================================
+
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ==========================================
+# DATASETS AND DATA
+# ==========================================
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Large datasets
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.xlsx
+*.xls
+*.jsonl
+
+# ==========================================
+# MACHINE LEARNING MODELS
+# ==========================================
+
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.pb
+*.safetensors
+
+# Model checkpoints
+checkpoints/
+models/checkpoints/
+
+# ==========================================
+# EXPERIMENTS AND LOGS
+# ==========================================
+
+logs/
+*.log
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+runs/
+outputs/
+
+# ==========================================
+# MACHINE LEARNING FRAMEWORKS
+# ==========================================
+
+# Hugging Face
+.cache/huggingface/
+huggingface/
+transformers_cache/
+
+# PyTorch
+.cache/torch/
+
+# TensorFlow
+.cache/tensorflow/
+
+# ==========================================
+# PYTHON CACHES
+# ==========================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+secrets.json
+credentials.json
+service-account.json
+
+# ==========================================
+# OS FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+.Trash-*
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.orig
+*.cache
+temp/
+tmp/
+
+# ==========================================
+# DISTRIBUTION / PACKAGING
+# ==========================================
+
+MANIFEST
+MANIFEST.in~
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================
+# DATABASES
+# ==========================================
+
+*.sqlite3
+*.db
+
+# ==========================================
+# DJANGO (IF USED)
+# ==========================================
+
+staticfiles/
+media/
+*.pot
+local_settings.py
+
+# ==========================================
+# DOCKER / LOCAL CONFIGURATION
+# ==========================================
+
+docker-compose.override.yml
+.env.docker
